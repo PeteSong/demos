@@ -1,0 +1,8 @@
+2025-04-13 07:24:24 [INFO] [ROOT] [test_logging_demo::test_get_logger] [test_logging_demo.py:8] [46958-MainThread] info from test_get_logger
+2025-04-13 07:24:24 [WARNING] [ROOT] [test_logging_demo::test_get_logger] [test_logging_demo.py:9] [46958-MainThread] warning from test_get_logger
+2025-04-13 07:24:24 [ERROR] [ROOT] [test_logging_demo::test_get_logger] [test_logging_demo.py:10] [46958-MainThread] error from test_get_logger
+2025-04-13 07:24:24 [CRITICAL] [ROOT] [test_logging_demo::test_get_logger] [test_logging_demo.py:11] [46958-MainThread] critical from test_get_logger
+2025-04-13 12:47:07 [INFO] [ROOT] [test_logging_demo::test_get_logger] [test_logging_demo.py:8] [70677-MainThread] info from test_get_logger
+2025-04-13 12:47:07 [WARNING] [ROOT] [test_logging_demo::test_get_logger] [test_logging_demo.py:9] [70677-MainThread] warning from test_get_logger
+2025-04-13 12:47:07 [ERROR] [ROOT] [test_logging_demo::test_get_logger] [test_logging_demo.py:10] [70677-MainThread] error from test_get_logger
+2025-04-13 12:47:07 [CRITICAL] [ROOT] [test_logging_demo::test_get_logger] [test_logging_demo.py:11] [70677-MainThread] critical from test_get_logger

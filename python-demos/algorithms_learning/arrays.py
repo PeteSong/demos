@@ -38,6 +38,7 @@ def binary_search(nums: list[int], target: int, left: int = 0, right: int | None
 
 
 def reverse(nums: list[int], p1: int = 0, p2: int = 0) -> None:
+    ''' like `reversed()` '''
     if nums is None or not isinstance(nums, list) or (nums_len := len(nums)) <= 1:
         return
 

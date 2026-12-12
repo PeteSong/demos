@@ -1,0 +1,4 @@
+2025-04-12 15:45:12 [INFO] [ROOT] [test_logging_demo::test_get_logger] [test_logging_demo.py:8] [25998-MainThread] info from test_get_logger
+2025-04-12 15:45:12 [WARNING] [ROOT] [test_logging_demo::test_get_logger] [test_logging_demo.py:9] [25998-MainThread] warning from test_get_logger
+2025-04-12 15:45:12 [ERROR] [ROOT] [test_logging_demo::test_get_logger] [test_logging_demo.py:10] [25998-MainThread] error from test_get_logger
+2025-04-12 15:45:12 [CRITICAL] [ROOT] [test_logging_demo::test_get_logger] [test_logging_demo.py:11] [25998-MainThread] critical from test_get_logger
